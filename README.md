@@ -100,6 +100,10 @@ The current demo export shape is documented in [`docs/evidence-schema.md`](docs/
 
 Use this kit as a synthetic evidence-preparation companion for Notary. Keep real memory data, private implementation details, and generated outputs out of the reviewed tree.
 
+## Built by Digitizer
+
+This project is built and maintained by [Digitizer](https://www.digitizer.studio/notary-proof-is-the-product/).
+
 ## License
 
 MIT, matching the public Notary repository.
